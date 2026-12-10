@@ -1,0 +1,158 @@
+
+.root {
+    -fx-background-color: #20232B;
+    -fx-padding: 20px;
+    -fx-spacing: 12px;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+
+}
+
+/* Pantalla da calculadora */
+#pantalla {
+    -fx-background-color: #303640;
+    -fx-background-radius: 10px;
+    -fx-text-fill: white;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-alignment: center-right;
+    -fx-padding: 15px;
+}
+
+/* Todos os botóns */
+.button {
+    -fx-background-color: #414854;
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 15px;
+    -fx-border-radius: 15px;
+
+    -fx-cursor: hand;
+    -fx-pref-width: 65px;
+    -fx-pref-height: 55px;
+}
+
+/* Efecto hover */
+.button:hover {
+    -fx-background-color: #596575;
+}
+
+
+/* CONTEDOR PRINCIPAL */
+.root {
+    -fx-background-color: #20232B;
+    -fx-padding: 20px;
+    -fx-spacing: 15px;
+}
+
+
+/* TITULO */
+
+#titulo {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+}
+
+/* PANEL DA PANTALLA */
+
+#panelPantalla {
+    -fx-background-color: #303640;
+    -fx-background-radius: 15px;
+    -fx-padding: 15px;
+    -fx-spacing: 10px;
+}
+
+/* Operación */
+
+#lblOperacion {
+    -fx-text-fill: #AAB2BF;
+    -fx-font-size: 20px;
+    -fx-alignment: center-right;
+}
+
+/* Resultado */
+
+#lblResultado {
+    -fx-text-fill: white;
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-alignment: center-right;
+}
+
+/* PANEL DOS BOTÓNS */
+#panelBotons {
+    -fx-background-color: #303640;
+    -fx-background-radius: 15px;
+    -fx-padding: 12px;
+}
+
+/* BOTÓNS XERAIS */
+
+.button {
+    -fx-background-color: #414854;
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+
+    -fx-pref-width: 65px;
+    -fx-pref-height: 55px;
+
+    -fx-cursor: hand;
+}
+
+/* Efecto ao pasar o rato */
+
+.button:hover {
+    -fx-background-color: #596575;
+}
+
+/* Efecto ao premer */
+
+.button:pressed {
+    -fx-background-color: #252A33;
+}
+
+/* BOTÓNS DE OPERACIÓNS */
+
+#btnSumar,
+#btnRestar,
+#btnMultiplicar,
+#btnDividir {
+    -fx-background-color: #596B91;
+}
+
+#btnSumar:hover,
+#btnRestar:hover,
+#btnMultiplicar:hover,
+#btnDividir:hover {
+    -fx-background-color: #7189B8;
+}
+
+
+/* BOTÓN RESET */
+
+
+#btnReset {
+    -fx-background-color: #B84B4B;
+    -fx-font-size: 15px;
+}
+
+#btnReset:hover {
+    -fx-background-color: #D65B5B;
+}
+
+/* BOTÓN IGUAL */
+
+#btnIgual {
+    -fx-background-color: #368A65;
+}
+
+#btnIgual:hover {
+    -fx-background-color: #45AD7E;
+}
